@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peminjaman Digital</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+<div class="container">
+  <h1>CHILLYBRARI</h1>
+
+  <!-- KATALOG -->
+  <div id="katalogPage">
+    <h2>Katalog Buku Lama</h2>
+    <div id="bookList" class="grid"></div>
+
+    <h2 class="center">Koleksi Terbaru</h2>
+    <div id="newBooks" class="grid"></div>
+  </div>
+
+  <!-- PEMINJAMAN -->
+  <div id="pinjamPage" class="hidden">
+    <button onclick="kembaliKatalog()">← Kembali</button>
+
+    <div class="card">
+      <h2>Form Peminjaman</h2>
+      <input type="text" id="nama" placeholder="Nama Peminjam">
+      <input type="text" id="buku" readonly>
+      <input type="date" id="tanggal">
+      <button onclick="ajukanPinjam()">Ajukan</button>
+    </div>
+
+    <h2>Pengajuan</h2>
+    <div id="loanList"></div>
+
+    <div>
+      <button onclick="setRole('user')">User</button>
+      <button onclick="setRole('pustakawan')">Pustakawan</button>
+      <p>Role: <span id="roleLabel">User</span></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
